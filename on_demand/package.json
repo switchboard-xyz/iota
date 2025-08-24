@@ -1,0 +1,13 @@
+{
+  "name": "iota-on-demand",
+  "type": "module",
+  "module": "index.ts",
+  "dependencies": {
+    "@iota/iota-sdk": "^1",
+    "@switchboard-xyz/iota-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

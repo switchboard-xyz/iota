@@ -1,0 +1,30 @@
+[package]
+name = "switchboard"
+edition = "2024.beta"
+version = "0.0.1"
+
+
+# Iota Testnet
+# UpgradeCap: 0x36966f1dd2af6ac38a0efe1fcb8d0f2e3a15ffc0bf2b07b968e8404a86727dbf
+# Publisher: 0x883aad2ccf5d22440d28c72ad145aca6ae85877fbfbcb6362458d4548b1d4121
+# AdminCap: 0x94cbee78f233d427ca31c28b74526ebb21870927ef164be00aabe5a9c2d3a215
+# State: 0xa10a4f562e44ba5c23171f131fdbc4f82dcf20a14db9a5776bdc72cd621a487b
+# Contracts V1: 0xad9557529ba97ccf94a6a89d759fc8c8a6da5f0b98630c0fb53fe3b6d6a8e97a
+
+# Iota mainnet
+# UpgradeCap: 0x85cf990be127795b36b23fc6fcb96e454722e41e186180c1f54e1fcc8d6303f0
+# Publisher: 0x10c54fd3208e7708b45a135c29f7c0f840b44cd821b42cb25d65baeb86339dc6
+# AdminCap: 0xf0008943939a703e1568a0f6427402857ed183bea2b16856692dc58e9af68bbb
+# State: 0xa005e0c89d6f038db38af2b521cffb41e3a7f41154a4105c2bace920be64d22e
+# Contracts V1: 0x8650249db8ffcffe8eb08b0696a8cb71e325f2afb9abc646f45344077b073ba1
+
+[dependencies.Iota]
+override = true
+git = "https://github.com/iotaledger/iota.git"
+subdir = "crates/iota-framework/packages/iota-framework"
+rev = "framework/testnet"
+
+[addresses]
+switchboard = "0x0"
+std = "0x1"
+iota =  "0x2"
